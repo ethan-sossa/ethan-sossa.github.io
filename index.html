@@ -1,21 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ETHAN SOSSA</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.5">
+    <title>ETHAN SOSSA</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div class="desktop">
-  <!--  put stuff here uhh ok-->
+    hola amigos
 </div>
 
-<footer="taskbar">
-  <button class="Starbutton" type="button">
-    <span class="logo" aria-hidden=""true></span>
-    <strong>Start</strong>
-  </button>
+<footer class="taskbar">
+    <button class="Starbutton" type="button">
+        <span class="logo" aria-hidden=""true></span>
+      <strong>Start</strong>
+    </button>
+    <div class="tdivider"></div>
+    <div class="system-tray">
+        <span id="tray-clock">12:00PM</span>
+    </div>
 </footer>
 </body>
+<script>
+    function updateClock() {
+        const now = new Date();
+
+        const timeString = now.toLocaleTimeString([], {
+          hour: 'numeric',
+          minute: '2-digit',
+          hour12: true
+        })
+
+        document.getElementById('tray-clock').textContent = timeString;
+      }
+
+      updateClock();
+      setInterval(updateClock, 1000);
+</script>
 </html>
