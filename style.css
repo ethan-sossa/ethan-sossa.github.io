@@ -1,0 +1,70 @@
+body {
+    background-color: #008080;
+    font-family: 'W95', Tahoma, sans-serif;
+    color: white;
+    font-size: 16px;
+    line-height: 16px;
+    -webkit-font-smoothing: none;
+    -moz-osx-font-smoothing: unset;
+    font-smooth: never;
+    display: flex;
+    flex-direction: column;
+    height: 100dvh;
+    user-select: none;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.desktop {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    padding: 12px;
+}
+
+.taskbar {
+    height: 30px;
+    background-color: #c0c0c0;
+    border-top: 2px solid #ffffff;
+
+}
+
+@font-face {
+    font-family: 'W95';
+    src: url('fonts/W95F.otf') format('opentype'),
+    font-weight: normal;
+    font-style: normal;
+}
+
+.Starbutton {
+    height: 22px;
+    background-color:#c0c0c0;
+    color: black;
+    font: inherit;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 0 8px;
+    cursor: pointer;
+    border-top: 2px solid #ffffff;
+    border-left: 2px solid #ffffff;
+    border-right: 2px solid #404040;
+    border-bottom: 2px solid #404040;
+    box-shadow: inset -1px -1px 0 #808080, inset 1px 1px 0 #dfdfdf;
+}
+.logo {
+    width: 16px;
+    height: 14px;
+    display: inline-block;
+    background-image: url('images/start.png');
+    background-size: cover;
+}
