@@ -2,40 +2,72 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.5">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ETHAN SOSSA</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="desktop">
-    hola amigos
-</div>
+    <div class="screen">
 
-<footer class="taskbar">
-    <button class="Starbutton" type="button">
-        <span class="logo" aria-hidden=""true></span>
-      <strong>Start</strong>
-    </button>
-    <div class="tdivider"></div>
-    <div class="system-tray">
-        <span id="tray-clock">12:00PM</span>
+        <!-- Desktop -->
+        <div class="desktop">
+            <!-- Welcome Window -->
+            <div class="win95-window" id="welcome-window" role="dialog" aria-labelledby="welcome-title">
+                <div class="win95-titlebar" data-drag-handle>
+                    <span class="win95-title" id="welcome-title">Welcome</span>
+                    <button class="win95-close-x" type="button" aria-label="Close" data-close-welcome>✕</button>
+                </div>
+
+                <div class="win95-body">
+                    <img class="welcome-banner" src="images/welcome-banner.png" alt="Welcome to Windows 95">
+
+                    <div class="welcome-content">
+                        <!-- Left column: Did you know box -->
+                        <div class="did-you-know">
+                            <div class="dyk-row">
+                                <img class="dyk-graphic" src="images/lightbulb.png" alt="">
+                                <div>
+                                    <p class="dyk-heading">Did you know...</p>
+                                    <p class="dyk-text">
+                                        To open a folder, just locate it on the desktop, then double-click its icon.
+                                    </p>
+                                </div>
+                            </div>
+                            <img class="dyk-computer" src="images/computer.png" alt="">
+                        </div>
+
+                        <!-- Right column: Action buttons -->
+                        <div class="welcome-actions">
+                            <button class="win95-btn" id="btn-whats-new" type="button" accesskey="n">
+                                What's <u>N</u>ew
+                            </button>
+                            <button class="win95-btn" id="btn-online-rg" type="button" accesskey="o">
+                                <u>O</u>nline Registration
+                            </button>
+                            <div class="welcome-divider"></div>
+                            <button class="win95-btn" type="button" data-close-welcome>
+                                Close
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Taskbar -->
+        <footer class="taskbar">
+            <button class="Starbutton" type="button">
+                <span class="logo" aria-hidden="true"></span>
+                <strong>Start</strong>
+            </button>
+            <div class="tdivider"></div>
+            <div class="system-tray">
+                <span id="tray-clock">12:00PM</span>
+            </div>
+        </footer>
+
     </div>
-</footer>
+
+    <script src="script.js"></script>
 </body>
-<script>
-    function updateClock() {
-        const now = new Date();
-
-        const timeString = now.toLocaleTimeString([], {
-          hour: 'numeric',
-          minute: '2-digit',
-          hour12: true
-        })
-
-        document.getElementById('tray-clock').textContent = timeString;
-      }
-
-      updateClock();
-      setInterval(updateClock, 1000);
-</script>
 </html>
