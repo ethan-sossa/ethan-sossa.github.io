@@ -16,7 +16,9 @@
             <div class="win95-window" id="welcome-window" role="dialog" aria-labelledby="welcome-title">
                 <div class="win95-titlebar" data-drag-handle>
                     <span class="win95-title" id="welcome-title">Welcome</span>
-                    <button class="win95-close-x" type="button" aria-label="Close" data-close-welcome>✕</button>
+                    <button class="win95-close-x" type="button" aria-label="Close" data-close-welcome>
+                        <img src="images/X.png" alt="Welcome to Windows 95">
+                    </button>
                 </div>
 
                 <div class="win95-body">
@@ -39,10 +41,10 @@
 
                         <!-- Right column: Action buttons -->
                         <div class="welcome-actions">
-                            <button class="win95-btn" id="btn-whats-new" type="button" accesskey="n">
+                            <button class="win95-btn no" id="btn-whats-new" type="button" accesskey="n">
                                 What's <u>N</u>ew
                             </button>
-                            <button class="win95-btn" id="btn-online-rg" type="button" accesskey="o">
+                            <button class="win95-btn no" id="btn-online-rg" type="button" accesskey="o">
                                 <u>O</u>nline Registration
                             </button>
                             <div class="welcome-divider"></div>
@@ -57,7 +59,7 @@
 
         <!-- Taskbar -->
         <footer class="taskbar">
-            <button class="Starbutton" type="button">
+            <button class="Starbutton no" type="button">
                 <span class="logo" aria-hidden="true"></span>
                 <strong>Start</strong>
             </button>

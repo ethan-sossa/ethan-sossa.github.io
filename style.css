@@ -18,6 +18,15 @@ body {
     height: 100dvh;
     overflow: hidden;
     background-color: #008080;
+    cursor: url('images/cursor/arrow.cur'), auto;
+}
+
+a:hover, button:hover {
+    cursor: url('images/cursor/pointer.cur'), pointer;
+}
+
+.no:hover {
+    cursor: url('images/cursor/no.cur'), auto;
 }
 
 .screen {
@@ -157,7 +166,7 @@ body {
     align-items: center;
     justify-content: space-between;
     padding: 0 2px 0 4px;
-    cursor: move;
+    cursor: url('images/cursor/move.cur'), move;
     touch-action: none;
 }
 
@@ -305,4 +314,12 @@ body {
     margin: 14px auto 0;
     max-width: 100%;
     height: auto;
+}
+
+.test {
+    background-color: white;
+    font-family: 'W95', Tahoma, sans-serif;
+    color: black;
+    padding: 20px;
+    font-size: 32px;
 }
