@@ -134,7 +134,7 @@ body {
 .win95-window {
     position: relative;
     top: 24px;
-    left: 200px;
+    left: calc(100% - 450px);
     width: 430px;
     max-width: calc(100% - 16px);
     background-color: #c0c0c0;
