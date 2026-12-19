@@ -22,8 +22,9 @@ function centerWindow(win) {
     win.style.top = y + 'px';
 }
 // centerWindow(welcomeWin);
+// donot reenable ts unless youre a perfectionist
 
-function makeDraggable(win) {
+function makeDraggable(win) { //this took like a bajillion minutes oh my god and ITS STILL BUGGY SEMOHOW BRO. 
     const handle = win.querySelector('[data-drag-handle]');
     let startX = 0, startY = 0, origLeft = 0, origTop = 0, scale = 1, dragging = false;
 
@@ -87,3 +88,22 @@ document.addEventListener('keydown', (e) => {
         closeWelcome();
     }
 });
+
+const JSONBIN_ID = '6b25fa081b791d55a1fe3304'; //read-only key. haha paxton what can you do now?
+const statuus = document.getElementById('tray-status');
+
+async function updatestatus() {
+    try {
+        const res = await fetch(`https://api.jsonbin.io/v3/b/${JSONBIN_ID}/latest`);
+        if (!res.ok) throw new Error('it couldnt load :(( try again idk?');
+        
+        const data = await res.json();
+        const statustext = data.record?.status ?? data.status //formattin g is absolute ahh
+        statuus.textContent = statustext || 'ONLINE';
+    } catch (err) {
+        statuus.textContent = 'offline or error';
+        console.error(err);
+    }
+}
+
+updatestatus();

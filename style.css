@@ -117,8 +117,8 @@ a:hover, button:hover {
     background-size: cover;
 }
 
-.system-tray {
-    margin-left: auto;
+.system-tray,
+.status-tray {
     flex-shrink: 0;
     height: 22px;
     padding: 0 8px;
@@ -129,6 +129,21 @@ a:hover, button:hover {
     border-right: 1px solid #ffffff;
     border-bottom: 1px solid #ffffff;
     white-space: nowrap;
+}
+
+.system-tray {
+    margin-left: auto;
+}
+
+.status-tray {
+    gap: 4px;
+    max-width: 180px;
+}
+
+.status-value {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .tdivider {
