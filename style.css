@@ -18,6 +18,7 @@
 
 * {
     box-sizing: border-box;
+  
 }
 
 html {
@@ -25,8 +26,10 @@ html {
 }
 
 body {
+    margin: 0;
     font-family: 'W95', sans-serif;
     font-weight: 400;
+    font-size: 32px;
 }
 
 .taskbar {
@@ -46,6 +49,7 @@ body {
     font-size: 32px;
     line-height: 1;
     user-select: none;
+    z-index: 100;
 }
 
 .START {
@@ -110,4 +114,71 @@ body {
     border-left: 2px solid #808080;
     border-right: 2px solid #dfdfdf;
     border-bottom: 2px solid #dfdfdf;
+}
+
+.desktop {
+    position: relative;
+    width: 100vw;
+    height: calc(100vh - 56px);
+    overflow: hidden;
+}
+
+.window {
+    position: absolute;
+    background-color: #c0c0c0;
+    padding: 4px;
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+    box-shadow:
+        inset 2px 2px 0 #dfdfdf,
+        inset -2px -2px 0 #808080;
+}
+
+.window-title {
+    background-color: #000080;
+    color: white;
+    user-select: none;
+    padding: 0 4px 4px 4px;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 100%;
+    padding: 4px 6px;
+    background-color: #c0c0c0;
+    font-family: 'W95', sans-serif;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    border-top: 2px solid white;
+    border-left: 2px solid white;
+    border-right: 2px solid black;
+    border-bottom: 2px solid black;
+    box-shadow:
+        inset 2px 2px 0 #dfdfdf,
+        inset -2px -2px 0 #808080;
+}
+
+.image {
+    image-rendering: pixelated;
+    display: block;
+}
+
+.button:active {
+    border-top-color: black;
+    border-left-color: black;
+    border-right-color: white;
+    border-bottom-color: white;
+    box-shadow:
+        inset 2px 2px 0 #808080,
+        inset -2px -2px 0 #dfdfdf;
+}
+
+.button:focus-visible {
+    outline: 2px dotted black;
+    outline-offset: -8px;
 }
