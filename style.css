@@ -29,7 +29,7 @@ body {
     margin: 0;
     font-family: 'W95', sans-serif;
     font-weight: 400;
-    font-size: 32px;
+    font-size: 24px;
 }
 
 .taskbar {
@@ -140,7 +140,10 @@ body {
     background-color: #000080;
     color: white;
     user-select: none;
-    padding: 0 4px 4px 4px;
+    padding: 2px 4px 0px 4px;
+    display: flex;
+    align-items: center;
+    height: 34px;
 }
 
 .button {
@@ -176,9 +179,68 @@ body {
     box-shadow:
         inset 2px 2px 0 #808080,
         inset -2px -2px 0 #dfdfdf;
+    padding: 6px 4px 2px 8px;
 }
 
 .button:focus-visible {
     outline: 2px dotted black;
     outline-offset: -8px;
+    border-color: black;
+}
+
+.x-button {
+    margin-left: auto;
+    margin-top: -2px;
+    height: 26px;
+    width: 30px;
+}
+
+.welcome-window {
+    display: flex;
+}
+
+.welcome-left {
+    display: flex;
+    background-color: #ffffdf;
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #dfdfdf;
+    border-bottom: 2px solid #dfdfdf;
+    width: 654px;
+    height: 304px;
+    font-size: 24px;
+    padding: 40px 64px 0 36px;
+    margin-right: 20px;
+    margin-left: 30px;
+    margin-bottom: 108px;
+}
+
+.welcome-intro {
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.welcome-right {
+    margin-right: 32px;
+    display: grid;
+    grid-auto-flow: row;
+    grid-auto-rows: 1fr;
+    height: 44px;
+    gap: 14px;
+}
+
+.welcome-right button {
+    padding: 10px 16px;
+    justify-content: center;
+    height: 44px;
+}
+
+.horizontal-divider {
+    height: 0;
+    border-top: 2px solid #808080;
+    border-left: 2px solid #808080;
+    border-right: 2px solid #dfdfdf;
+    border-bottom: 2px solid #dfdfdf;
+    margin-top: 12px;
+    margin-bottom: 12px;
 }
